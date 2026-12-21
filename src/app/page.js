@@ -409,7 +409,7 @@ export default function LandingPage() {
                     <div className="absolute -inset-1 bg-gradient-to-r from-slate-800 via-slate-700 to-slate-900 rounded-2xl blur-xl opacity-50 group-hover:opacity-80 transition-opacity duration-500"></div>
                     <div className="relative w-[350px] h-[350px] sm:w-[380px] sm:h-[380px]">
                       <TiltedCard
-                        imageSrc="/images/aboutme.jpg"
+                        imageSrc="/images/aboutme.png"
                         altText="Khristian Angelo Tiu"
                         captionText="Khristian Angelo Tiu"
                         containerClassName="w-full h-full shadow-2xl"
